@@ -6,18 +6,19 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Bad Ragaz: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-12-05 06:08 UTC, Bad Ragaz: Systematische Sammlung (badragaz.tlex.ch): 18 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; keine Änderung; 0 nicht veröffentlicht, davon 0 ohne Grund.
+**Letzte Prüfung:** 2026-12-06 06:18 UTC, Bad Ragaz: Systematische Sammlung (badragaz.tlex.ch): 18 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; keine Änderung; 0 nicht veröffentlicht, davon 0 ohne Grund.
 
 ## Quellen
 
 | Quelle | Ordner | Wie oft | Letzte erfolgreiche Prüfung | Letztes Ergebnis | Stand |
 | --- | --- | --- | --- | --- | --- |
-| [Bad Ragaz: Systematische Sammlung (badragaz.tlex.ch)](https://badragaz.tlex.ch/) | `<act>/` | täglich | 2026-12-05 06:08 UTC | keine Änderung | beobachtet |
+| [Bad Ragaz: Systematische Sammlung (badragaz.tlex.ch)](https://badragaz.tlex.ch/) | `<act>/` | täglich | 2026-12-06 06:18 UTC | keine Änderung | beobachtet |
 
 ## Die letzten 30 Tage
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-06 06:17](checks/2026-12.md#ch-lexwork-bad-ragaz-city-20261206t061744z) | lexwork-bad-ragaz-city | 18 | 0 | 0 | 0 | 0 (0) | keine Änderung | — |
 | [2026-12-05 06:07](checks/2026-12.md#ch-lexwork-bad-ragaz-city-20261205t060749z) | lexwork-bad-ragaz-city | 18 | 0 | 0 | 0 | 0 (0) | keine Änderung | — |
 | [2026-12-04 06:13](checks/2026-12.md#ch-lexwork-bad-ragaz-city-20261204t061347z) | lexwork-bad-ragaz-city | 18 | 0 | 0 | 0 | 0 (0) | keine Änderung | — |
 | [2026-12-03 06:09](checks/2026-12.md#ch-lexwork-bad-ragaz-city-20261203t060947z) | lexwork-bad-ragaz-city | 18 | 0 | 0 | 0 | 0 (0) | keine Änderung | — |
