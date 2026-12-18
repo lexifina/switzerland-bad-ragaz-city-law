@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-17T15:08:31Z",
+ "generated": "2026-12-18T23:40:44Z",
  "latest": {
   "lexwork-bad-ragaz-city|switzerland/st-gallen/bad-ragaz/acts": {
-   "attempt": 8,
+   "attempt": 5,
    "audit": null,
    "census": {},
-   "check_id": "ch-lexwork-bad-ragaz-city-20261217T150716Z",
+   "check_id": "ch-lexwork-bad-ragaz-city-20261218T233941Z",
    "commits": null,
    "corpus": "switzerland/st-gallen/bad-ragaz/acts",
    "error": "RuntimeError: switzerland-bad-ragaz-city-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-17T15:07:17Z",
+   "finished": "2026-12-18T23:39:43Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "lexwork-bad-ragaz-city",
-   "started": "2026-12-17T15:07:16Z",
+   "started": "2026-12-18T23:39:41Z",
    "unexplained": 0,
    "verify": null
   }
