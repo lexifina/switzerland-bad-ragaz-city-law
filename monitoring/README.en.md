@@ -6,7 +6,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Bad Ragaz only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-17 15:07 UTC, Bad Ragaz: systematic collection (badragaz.tlex.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-18 23:39 UTC, Bad Ragaz: systematic collection (badragaz.tlex.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -18,6 +18,11 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-18 23:39](checks/2026-12.md#ch-lexwork-bad-ragaz-city-20261218t233941z) | lexwork-bad-ragaz-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-18 11:07](checks/2026-12.md#ch-lexwork-bad-ragaz-city-20261218t110731z) | lexwork-bad-ragaz-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-18 09:06](checks/2026-12.md#ch-lexwork-bad-ragaz-city-20261218t090657z) | lexwork-bad-ragaz-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-18 08:06](checks/2026-12.md#ch-lexwork-bad-ragaz-city-20261218t080659z) | lexwork-bad-ragaz-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-18 05:48](checks/2026-12.md#ch-lexwork-bad-ragaz-city-20261218t054828z) | lexwork-bad-ragaz-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-17 15:07](checks/2026-12.md#ch-lexwork-bad-ragaz-city-20261217t150716z) | lexwork-bad-ragaz-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-17 14:07](checks/2026-12.md#ch-lexwork-bad-ragaz-city-20261217t140753z) | lexwork-bad-ragaz-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-17 13:07](checks/2026-12.md#ch-lexwork-bad-ragaz-city-20261217t130714z) | lexwork-bad-ragaz-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
