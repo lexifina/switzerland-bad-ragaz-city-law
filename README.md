@@ -14,76 +14,76 @@ The text is in German, exactly as the municipality publishes it.
 
 | Folder | Act | Versions | History |
 | --- | --- | ---: | --- |
-| `1-1-1/` | Gemeindeordnung (SRS 1.1-1) | 1 | one version (the oldest available), 1 May 2020 |
-| `1-1-2/` | Region Sarganserland-Werdenberg, Statuten (SRS 1.1-2) | 1 | one version (the oldest available), 1 January 2024 |
-| `1-3-1/` | Gebührentarif Einbürgerungsverfahren (SRS 1.3-1) | 1 | as enacted, 1 January 2018 |
-| `1-6-1/` | Geschäftsreglement (SRS 1.6-1) | 1 | as enacted, 1 January 2010 |
-| `1-6-2/` | Zusatz-Spesenreglement für den Gemeindepräsidenten oder Gemeindepräsidentin (hätte auch Gültigkeit für vollamtliche Gemeinderäte) (SRS 1.6-2) | 1 | as enacted, 1 January 2008 |
-| `1-6-3/` | Vereinbarung über die Führung der idsl (SRS 1.6-3) | 1 | as enacted, 1 August 2018 |
-| `1-7-1/` | Personalreglement (SRS 1.7-1) | 1 | as enacted, 1 January 2017 |
-| `1-7-1-1/` | Ausführungsbestimmungen zum Personalreglement (SRS 1.7-1.1) | 1 | one version (the oldest available), 1 January 2024 |
-| `1-7-1-2/` | Spesenreglement (SRS 1.7-1.2) | 1 | as enacted, 1 January 2008 |
-| `1-7-1-3/` | Weiterbildung, Regelung Kostenübernahme (SRS 1.7-1.3) | 1 | as enacted, 7 May 2002 |
-| `2-1-1/` | Reglement über die Delegation von Zuständigkeiten im Bereich des Zivilrechts (SRS 2.1-1) | 1 | as enacted, 8 February 2006 |
-| `2-1-2/` | Reglement über die Kosten der Nachführung der amtlichen Vermessung (SRS 2.1-2) | 1 | as enacted, 1 March 2020 |
-| `2-1-3/` | Vereinbarung über die gemeinsame Führung des Grundbuchamtes (SRS 2.1-3) | 1 | as enacted, 1 October 2022 |
-| `2-1-4/` | Vereinbarung über die Führung des Regionalen Zivilstandsamtes Sarganserland (SRS 2.1-4) | 1 | as enacted, 1 January 2009 |
-| `4-2-1/` | Schulordnung (SRS 4.2-1) | 1 | as enacted, 1 January 2020 |
-| `4-2-2/` | Reglement für die Schulleitung (SRS 4.2-2) | 1 | as enacted, 1 January 2020 |
-| `4-2-3/` | Reglement über den Robert-Hohl-Bildungsfonds (SRS 4.2-3) | 1 | as enacted, 1 December 2024 |
-| `5-3-1/` | Vereinbarung Bevölkerungsschutz-Region Sarganserland (SRS 5.3-1) | 1 | as enacted, 1 January 2023 |
-| `5-5-1/` | Feuerschutzreglement (SRS 5.5-1) | 1 | as enacted, 1 January 2023 |
-| `6-1-2-rrwf/` | Reglement über die Reserve Werterhalt Finanzvermögen (SRS 6.1-2) | 1 | as enacted, 1 January 2023 |
-| `6-6-1/` | Benützungsvorschriften Mehrzweckgebäude Bad Ragaz (SRS 6.6-1) | 1 | as enacted, 1 January 2003 |
-| `6-6-2/` | Benützungsreglement für Schulanlagen (SRS 6.6-2) | 1 | as enacted, 1 August 2021 |
-| `6-6-3/` | Benützungsordnung der Sportanlagen Ri-Au und Giessenpark (SRS 6.6-3) | 1 | as enacted, 1 January 2024 |
-| `6-6-3-1/` | Betriebsreglement Sportplatz Ri-Au (SRS 6.6-3.1) | 1 | as enacted, 1 January 1986 |
-| `7-1-1/` | Baureglement (SRS 7.1-1) | 1 | one version (the oldest available), 1 May 2010 |
-| `7-1-2-svo/` | Schutzverordnung (SRS 7.1-2) | 1 | as enacted, 8 May 2009 |
-| `7-1-3/` | Kernzonenreglement (SRS 7.1-3) | 1 | as enacted, 3 May 1990 |
-| `7-1-4/` | Parkplatzreglement (SRS 7.1-4) | 1 | as enacted, 26 October 1983 |
-| `7-3-1/` | Pilzschutzverordnung (SRS 7.3-1) | 1 | as enacted, 1 January 1998 |
-| `7-3-2/` | Vereinbarung über die Pilzkontrolle Sarganserland (SRS 7.3-2) | 1 | as enacted, 1 July 2017 |
-| `7-3-3/` | Schutzzonenreglement Föhrenwald (SRS 7.3-3) | 1 | as enacted, 14 May 1979 |
-| `7-3-4/` | Schutzzonenreglement Grundwasserschutzzone für die Quelle Gisibel (SRS 7.3-4) | 1 | as enacted, 8 June 1993 |
-| `7-3-5/` | Grundwasserschutzzone für die Quelle «Pardatsch», Schutzzonenreglement (SRS 7.3-5) | 1 | as enacted, 15 July 1998 |
-| `7-3-6/` | Grundwasserschutzzone für das Grundwasser-Pumpwerk «Sarelli», Schutzzonenreglement (SRS 7.3-6) | 1 | as enacted, 5 February 1999 |
-| `7-3-7/` | Grundwasserschutzzone für die Quellen Rüti, Sergeuris: Schutzzonenreglement (SRS 7.3-7) | 1 | as enacted, 16 February 1999 |
-| `7-3-8/` | Grundwasserschutzareal «Uf der Insel», Bad Ragaz, Schutzarealreglement (SRS 7.3-8) | 1 | as enacted, 2 November 2000 |
-| `7-3-9/` | Grundwasserschutzzonen für die Bölliquellen (SRS 7.3-9) | 1 | as enacted, 2 May 2011 |
-| `7-3-10/` | Grundwasserschutzzonen für die Quellen Talbühel, Schutzzonenreglement (SRS 7.3-10) | 1 | as enacted, 12 April 2016 |
-| `7-3-11/` | Schutzzonenreglement für die geplante Grundwasserfassung Neugüeter (SRS 7.3-11) | 1 | as enacted, 29 April 2020 |
-| `7-3-12/` | Schutzarealreglement für das Grundwasserschutzareal Heulöser (SRS 7.3-12) | 1 | as enacted, 25 January 2024 |
-| `7-4-2-1-warmeverbundreglement/` | Reglement für Anschlüsse an das Wärmeverteilnetz und Lieferung von Wärme-Energie (SRS 7.4.2-1) | 1 | as enacted, 1 January 1998 |
-| `7-4-3-1/` | Wasserreglement (SRS 7.4.3-1) | 1 | as enacted, 1 January 2011 |
-| `7-4-3-2/` | Abwasserreglement (SRS 7.4.3-2) | 1 | as enacted, 1 January 2011 |
-| `7-4-3-2-1/` | Gebührentarif für die Abwasserbeseitigung (SRS 7.4.3-2.1) | 1 | one version (the oldest available), 1 January 2021 |
-| `7-4-3-3/` | Vereinbarung betreffend Anschluss der Abwässer aus dem Gebiet Valens an die Kanalisation und die Abwasserreinigungsanlage von Bad Ragaz (Ergänzung zum Vertrag betreffend die Ableitung der Schmutzwasser aus dem Einzugsgebiet des Dorfes Pfäfers in die Abwasserreinigungsanlage Bad Ragaz vom 26. August 1974) (SRS 7.4.3-3) | 1 | as enacted, 3 May 2007 |
-| `7-4-4-1-abfallreglement/` | Reglement über die Abfallbewirtschaftung und Abfallentsorgung (SRS 7.4.4-1) | 1 | as enacted, 1 January 2004 |
-| `7-4-4-1-1/` | Vollzugsvorschriften zum Reglement über die Abfallbewirtschaftung und Abfallentsorgung (SRS 7.4.4-1.1) | 1 | as enacted, 1 January 2004 |
-| `7-4-4-1-2/` | Gebührentarif zum Reglement über die Abfallbewirtschaftung und Abfallentsorgung (Abfallreglement) (SRS 7.4.4-1.2) | 1 | one version (the oldest available), 1 January 2025 |
-| `7-4-4-2/` | Statuten des Vereins für Abfallentsorgung (SRS 7.4.4-2) | 1 | one version (the oldest available), 31 December 2012 |
-| `7-7-1/` | Nutzungsabgabe für die Benützung von öffentlichem Grund (gesteigerter Gemeingebrauch) (SRS 7.7-1) | 1 | as enacted, 19 February 2013 |
-| `7-7-2-parkierungsreglement/` | Reglement über das Parkieren auf öffentlichem Grund (SRS 7.7-2) | 1 | as enacted, 1 January 2002 |
-| `7-7-2-1/` | Gebührentarif für die Parkplätze auf öffentlichem Grund (SRS 7.7-2.1) | 1 | one version (the oldest available), 1 September 2019 |
-| `8-1-1/` | Vereinbarung über den Zweckverband Pflegezentrum Sarganserland (SRS 8.1-1) | 1 | one version (the oldest available), 1 January 2021 |
-| `8-1-2/` | Vereinbarung der Zweckverbandsgemeinden PZSL über den Ausbildungsverbund Sarganserland (SRS 8.1-2) | 1 | as enacted, 1 April 2022 |
-| `8-2-1/` | Friedhofreglement (SRS 8.2-1) | 1 | one version (the oldest available), 11 August 2009 |
-| `8-2-1-1/` | Gebührentarif Friedhofreglement (SRS 8.2-1.1) | 1 | as enacted, 9 June 2009 |
-| `8-3-1/` | Vereinbarung über den Betrieb der regionalen Tierkörpersammelstelle in Bad Ragaz (SRS 8.3-1) | 1 | as enacted, 1 January 2022 |
-| `8-3-1-1/` | Reglement über die Beseitigung von Tierkörpern und Tierkörperteilen sowie den Betrieb der regionalen Tierkörpersammelstelle in Bad Ragaz (SRS 8.3-1.1) | 1 | as enacted, 7 April 2022 |
-| `8-7-1-altersheimreglement/` | Reglement für das Altersheim Allmend (SRS 8.7-1) | 1 | as enacted, 1 January 2017 |
-| `8-7-1-1/` | Hausordnung Altersheim Allmend (SRS 8.7-1.1) | 1 | as enacted, 1 May 2007 |
-| `8-7-1-2/` | Taxordnung Altersheim Allmend (SRS 8.7-1.2) | 1 | as enacted, 1 January 2023 |
-| `8-7-2/` | Kompetenzordnung für das Sozialamt (SRS 8.7-2) | 1 | as enacted, 1 May 2017 |
-| `8-7-3/` | Sozialhilfe-Unterstützungsrichtlinien (SRS 8.7-3) | 1 | as enacted, 1 January 2023 |
-| `8-7-4/` | Vereinbarung über die Führung der Mütter- und Väterberatung Sarganserland (MVBS) (SRS 8.7-4) | 1 | as enacted, 1 January 2017 |
-| `8-7-5/` | Vereinbarung «Zweckverband Soziale Dienste Sarganserland» (SRS 8.7-5) | 1 | as enacted, 1 January 2024 |
-| `9-4-1-campingreglement/` | Verordnung über die Errichtung und den Betrieb von Camping- und Zeltplätzen in der politischen Gemeinde Bad Ragaz (SRS 9.4-1) | 1 | as enacted, 30 July 1979 |
-| `9-4-2/` | Reglement über die Kurtaxen (SRS 9.4-2) | 1 | one version (the oldest available), 1 January 2008 |
-| `9-4-2-1/` | Ausführungsbestimmungen zum Reglement über die Kurtaxen (SRS 9.4-2.1) | 1 | as enacted, 1 January 1999 |
-| `9-5-1/` | Gastwirtschaftsreglement (SRS 9.5-1) | 1 | as enacted, 10 January 1986 |
-| `9-5-2-ladenoffnungsreglement/` | Reglement über die Ladenöffnung (SRS 9.5-2) | 1 | as enacted, 1 July 2015 |
+| `1/1-1-1/` | Gemeindeordnung (SRS 1.1-1) | 1 | one version (the oldest available), 1 May 2020 |
+| `1/1-1-2/` | Region Sarganserland-Werdenberg, Statuten (SRS 1.1-2) | 1 | one version (the oldest available), 1 January 2024 |
+| `1/1-3-1/` | Gebührentarif Einbürgerungsverfahren (SRS 1.3-1) | 1 | as enacted, 1 January 2018 |
+| `1/1-6-1/` | Geschäftsreglement (SRS 1.6-1) | 1 | as enacted, 1 January 2010 |
+| `1/1-6-2/` | Zusatz-Spesenreglement für den Gemeindepräsidenten oder Gemeindepräsidentin (hätte auch Gültigkeit für vollamtliche Gemeinderäte) (SRS 1.6-2) | 1 | as enacted, 1 January 2008 |
+| `1/1-6-3/` | Vereinbarung über die Führung der idsl (SRS 1.6-3) | 1 | as enacted, 1 August 2018 |
+| `1/1-7-1/` | Personalreglement (SRS 1.7-1) | 1 | as enacted, 1 January 2017 |
+| `1/1-7-1-1/` | Ausführungsbestimmungen zum Personalreglement (SRS 1.7-1.1) | 1 | one version (the oldest available), 1 January 2024 |
+| `1/1-7-1-2/` | Spesenreglement (SRS 1.7-1.2) | 1 | as enacted, 1 January 2008 |
+| `1/1-7-1-3/` | Weiterbildung, Regelung Kostenübernahme (SRS 1.7-1.3) | 1 | as enacted, 7 May 2002 |
+| `2/2-1-1/` | Reglement über die Delegation von Zuständigkeiten im Bereich des Zivilrechts (SRS 2.1-1) | 1 | as enacted, 8 February 2006 |
+| `2/2-1-2/` | Reglement über die Kosten der Nachführung der amtlichen Vermessung (SRS 2.1-2) | 1 | as enacted, 1 March 2020 |
+| `2/2-1-3/` | Vereinbarung über die gemeinsame Führung des Grundbuchamtes (SRS 2.1-3) | 1 | as enacted, 1 October 2022 |
+| `2/2-1-4/` | Vereinbarung über die Führung des Regionalen Zivilstandsamtes Sarganserland (SRS 2.1-4) | 1 | as enacted, 1 January 2009 |
+| `4/4-2-1/` | Schulordnung (SRS 4.2-1) | 1 | as enacted, 1 January 2020 |
+| `4/4-2-2/` | Reglement für die Schulleitung (SRS 4.2-2) | 1 | as enacted, 1 January 2020 |
+| `4/4-2-3/` | Reglement über den Robert-Hohl-Bildungsfonds (SRS 4.2-3) | 1 | as enacted, 1 December 2024 |
+| `5/5-3-1/` | Vereinbarung Bevölkerungsschutz-Region Sarganserland (SRS 5.3-1) | 1 | as enacted, 1 January 2023 |
+| `5/5-5-1/` | Feuerschutzreglement (SRS 5.5-1) | 1 | as enacted, 1 January 2023 |
+| `6/6-1-2-rrwf/` | Reglement über die Reserve Werterhalt Finanzvermögen (SRS 6.1-2) | 1 | as enacted, 1 January 2023 |
+| `6/6-6-1/` | Benützungsvorschriften Mehrzweckgebäude Bad Ragaz (SRS 6.6-1) | 1 | as enacted, 1 January 2003 |
+| `6/6-6-2/` | Benützungsreglement für Schulanlagen (SRS 6.6-2) | 1 | as enacted, 1 August 2021 |
+| `6/6-6-3/` | Benützungsordnung der Sportanlagen Ri-Au und Giessenpark (SRS 6.6-3) | 1 | as enacted, 1 January 2024 |
+| `6/6-6-3-1/` | Betriebsreglement Sportplatz Ri-Au (SRS 6.6-3.1) | 1 | as enacted, 1 January 1986 |
+| `7/7-1-1/` | Baureglement (SRS 7.1-1) | 1 | one version (the oldest available), 1 May 2010 |
+| `7/7-1-2-svo/` | Schutzverordnung (SRS 7.1-2) | 1 | as enacted, 8 May 2009 |
+| `7/7-1-3/` | Kernzonenreglement (SRS 7.1-3) | 1 | as enacted, 3 May 1990 |
+| `7/7-1-4/` | Parkplatzreglement (SRS 7.1-4) | 1 | as enacted, 26 October 1983 |
+| `7/7-3-1/` | Pilzschutzverordnung (SRS 7.3-1) | 1 | as enacted, 1 January 1998 |
+| `7/7-3-2/` | Vereinbarung über die Pilzkontrolle Sarganserland (SRS 7.3-2) | 1 | as enacted, 1 July 2017 |
+| `7/7-3-3/` | Schutzzonenreglement Föhrenwald (SRS 7.3-3) | 1 | as enacted, 14 May 1979 |
+| `7/7-3-4/` | Schutzzonenreglement Grundwasserschutzzone für die Quelle Gisibel (SRS 7.3-4) | 1 | as enacted, 8 June 1993 |
+| `7/7-3-5/` | Grundwasserschutzzone für die Quelle «Pardatsch», Schutzzonenreglement (SRS 7.3-5) | 1 | as enacted, 15 July 1998 |
+| `7/7-3-6/` | Grundwasserschutzzone für das Grundwasser-Pumpwerk «Sarelli», Schutzzonenreglement (SRS 7.3-6) | 1 | as enacted, 5 February 1999 |
+| `7/7-3-7/` | Grundwasserschutzzone für die Quellen Rüti, Sergeuris: Schutzzonenreglement (SRS 7.3-7) | 1 | as enacted, 16 February 1999 |
+| `7/7-3-8/` | Grundwasserschutzareal «Uf der Insel», Bad Ragaz, Schutzarealreglement (SRS 7.3-8) | 1 | as enacted, 2 November 2000 |
+| `7/7-3-9/` | Grundwasserschutzzonen für die Bölliquellen (SRS 7.3-9) | 1 | as enacted, 2 May 2011 |
+| `7/7-3-10/` | Grundwasserschutzzonen für die Quellen Talbühel, Schutzzonenreglement (SRS 7.3-10) | 1 | as enacted, 12 April 2016 |
+| `7/7-3-11/` | Schutzzonenreglement für die geplante Grundwasserfassung Neugüeter (SRS 7.3-11) | 1 | as enacted, 29 April 2020 |
+| `7/7-3-12/` | Schutzarealreglement für das Grundwasserschutzareal Heulöser (SRS 7.3-12) | 1 | as enacted, 25 January 2024 |
+| `7/7-4-2-1-warmeverbundreglement/` | Reglement für Anschlüsse an das Wärmeverteilnetz und Lieferung von Wärme-Energie (SRS 7.4.2-1) | 1 | as enacted, 1 January 1998 |
+| `7/7-4-3-1/` | Wasserreglement (SRS 7.4.3-1) | 1 | as enacted, 1 January 2011 |
+| `7/7-4-3-2/` | Abwasserreglement (SRS 7.4.3-2) | 1 | as enacted, 1 January 2011 |
+| `7/7-4-3-2-1/` | Gebührentarif für die Abwasserbeseitigung (SRS 7.4.3-2.1) | 1 | one version (the oldest available), 1 January 2021 |
+| `7/7-4-3-3/` | Vereinbarung betreffend Anschluss der Abwässer aus dem Gebiet Valens an die Kanalisation und die Abwasserreinigungsanlage von Bad Ragaz (Ergänzung zum Vertrag betreffend die Ableitung der Schmutzwasser aus dem Einzugsgebiet des Dorfes Pfäfers in die Abwasserreinigungsanlage Bad Ragaz vom 26. August 1974) (SRS 7.4.3-3) | 1 | as enacted, 3 May 2007 |
+| `7/7-4-4-1-abfallreglement/` | Reglement über die Abfallbewirtschaftung und Abfallentsorgung (SRS 7.4.4-1) | 1 | as enacted, 1 January 2004 |
+| `7/7-4-4-1-1/` | Vollzugsvorschriften zum Reglement über die Abfallbewirtschaftung und Abfallentsorgung (SRS 7.4.4-1.1) | 1 | as enacted, 1 January 2004 |
+| `7/7-4-4-1-2/` | Gebührentarif zum Reglement über die Abfallbewirtschaftung und Abfallentsorgung (Abfallreglement) (SRS 7.4.4-1.2) | 1 | one version (the oldest available), 1 January 2025 |
+| `7/7-4-4-2/` | Statuten des Vereins für Abfallentsorgung (SRS 7.4.4-2) | 1 | one version (the oldest available), 31 December 2012 |
+| `7/7-7-1/` | Nutzungsabgabe für die Benützung von öffentlichem Grund (gesteigerter Gemeingebrauch) (SRS 7.7-1) | 1 | as enacted, 19 February 2013 |
+| `7/7-7-2-parkierungsreglement/` | Reglement über das Parkieren auf öffentlichem Grund (SRS 7.7-2) | 1 | as enacted, 1 January 2002 |
+| `7/7-7-2-1/` | Gebührentarif für die Parkplätze auf öffentlichem Grund (SRS 7.7-2.1) | 1 | one version (the oldest available), 1 September 2019 |
+| `8/8-1-1/` | Vereinbarung über den Zweckverband Pflegezentrum Sarganserland (SRS 8.1-1) | 1 | one version (the oldest available), 1 January 2021 |
+| `8/8-1-2/` | Vereinbarung der Zweckverbandsgemeinden PZSL über den Ausbildungsverbund Sarganserland (SRS 8.1-2) | 1 | as enacted, 1 April 2022 |
+| `8/8-2-1/` | Friedhofreglement (SRS 8.2-1) | 1 | one version (the oldest available), 11 August 2009 |
+| `8/8-2-1-1/` | Gebührentarif Friedhofreglement (SRS 8.2-1.1) | 1 | as enacted, 9 June 2009 |
+| `8/8-3-1/` | Vereinbarung über den Betrieb der regionalen Tierkörpersammelstelle in Bad Ragaz (SRS 8.3-1) | 1 | as enacted, 1 January 2022 |
+| `8/8-3-1-1/` | Reglement über die Beseitigung von Tierkörpern und Tierkörperteilen sowie den Betrieb der regionalen Tierkörpersammelstelle in Bad Ragaz (SRS 8.3-1.1) | 1 | as enacted, 7 April 2022 |
+| `8/8-7-1-altersheimreglement/` | Reglement für das Altersheim Allmend (SRS 8.7-1) | 1 | as enacted, 1 January 2017 |
+| `8/8-7-1-1/` | Hausordnung Altersheim Allmend (SRS 8.7-1.1) | 1 | as enacted, 1 May 2007 |
+| `8/8-7-1-2/` | Taxordnung Altersheim Allmend (SRS 8.7-1.2) | 1 | as enacted, 1 January 2023 |
+| `8/8-7-2/` | Kompetenzordnung für das Sozialamt (SRS 8.7-2) | 1 | as enacted, 1 May 2017 |
+| `8/8-7-3/` | Sozialhilfe-Unterstützungsrichtlinien (SRS 8.7-3) | 1 | as enacted, 1 January 2023 |
+| `8/8-7-4/` | Vereinbarung über die Führung der Mütter- und Väterberatung Sarganserland (MVBS) (SRS 8.7-4) | 1 | as enacted, 1 January 2017 |
+| `8/8-7-5/` | Vereinbarung «Zweckverband Soziale Dienste Sarganserland» (SRS 8.7-5) | 1 | as enacted, 1 January 2024 |
+| `9/9-4-1-campingreglement/` | Verordnung über die Errichtung und den Betrieb von Camping- und Zeltplätzen in der politischen Gemeinde Bad Ragaz (SRS 9.4-1) | 1 | as enacted, 30 July 1979 |
+| `9/9-4-2/` | Reglement über die Kurtaxen (SRS 9.4-2) | 1 | one version (the oldest available), 1 January 2008 |
+| `9/9-4-2-1/` | Ausführungsbestimmungen zum Reglement über die Kurtaxen (SRS 9.4-2.1) | 1 | as enacted, 1 January 1999 |
+| `9/9-5-1/` | Gastwirtschaftsreglement (SRS 9.5-1) | 1 | as enacted, 10 January 1986 |
+| `9/9-5-2-ladenoffnungsreglement/` | Reglement über die Ladenöffnung (SRS 9.5-2) | 1 | as enacted, 1 July 2015 |
 
 ## Source
 
