@@ -6,7 +6,7 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Bad Ragaz: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-12-26 21:25 UTC, Bad Ragaz: Systematische Sammlung (badragaz.tlex.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
+**Letzte Prüfung:** 2026-12-29 15:07 UTC, Bad Ragaz: Systematische Sammlung (badragaz.tlex.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
 
 ## Quellen
 
@@ -18,6 +18,14 @@ Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.co
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-29 15:07](checks/2026-12.md#ch-lexwork-bad-ragaz-city-20261229t150711z) | lexwork-bad-ragaz-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-29 14:07](checks/2026-12.md#ch-lexwork-bad-ragaz-city-20261229t140719z) | lexwork-bad-ragaz-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-29 13:07](checks/2026-12.md#ch-lexwork-bad-ragaz-city-20261229t130717z) | lexwork-bad-ragaz-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-29 12:08](checks/2026-12.md#ch-lexwork-bad-ragaz-city-20261229t120829z) | lexwork-bad-ragaz-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-29 11:07](checks/2026-12.md#ch-lexwork-bad-ragaz-city-20261229t110720z) | lexwork-bad-ragaz-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-29 10:07](checks/2026-12.md#ch-lexwork-bad-ragaz-city-20261229t100715z) | lexwork-bad-ragaz-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-29 08:08](checks/2026-12.md#ch-lexwork-bad-ragaz-city-20261229t080848z) | lexwork-bad-ragaz-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-29 05:20](checks/2026-12.md#ch-lexwork-bad-ragaz-city-20261229t052056z) | lexwork-bad-ragaz-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-26 21:25](checks/2026-12.md#ch-lexwork-bad-ragaz-city-20261226t212512z) | lexwork-bad-ragaz-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-23 08:09](checks/2026-12.md#ch-lexwork-bad-ragaz-city-20261223t080954z) | lexwork-bad-ragaz-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-23 05:20](checks/2026-12.md#ch-lexwork-bad-ragaz-city-20261223t052028z) | lexwork-bad-ragaz-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
@@ -122,11 +130,6 @@ Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.co
 | [2026-12-02 06:20](checks/2026-12.md#ch-lexwork-bad-ragaz-city-20261202t062003z) | lexwork-bad-ragaz-city | 18 | 0 | 0 | 0 | 0 (0) | keine Änderung | — |
 | [2026-12-01 06:45](checks/2026-12.md#ch-lexwork-bad-ragaz-city-20261201t064548z) | lexwork-bad-ragaz-city | 18 | 0 | 0 | 0 | 0 (0) | keine Änderung | — |
 | [2026-11-30 06:41](checks/2026-11.md#ch-lexwork-bad-ragaz-city-20261130t064145z) | lexwork-bad-ragaz-city | 18 | 0 | 0 | 0 | 0 (0) | keine Änderung | — |
-| [2026-11-29 06:34](checks/2026-11.md#ch-lexwork-bad-ragaz-city-20261129t063449z) | lexwork-bad-ragaz-city | 18 | 0 | 0 | 0 | 0 (0) | keine Änderung | — |
-| [2026-11-28 08:12](checks/2026-11.md#ch-lexwork-bad-ragaz-city-20261128t081205z) | lexwork-bad-ragaz-city | 18 | 0 | 0 | 0 | 0 (0) | keine Änderung | — |
-| [2026-11-28 07:07](checks/2026-11.md#ch-lexwork-bad-ragaz-city-20261128t070708z) | lexwork-bad-ragaz-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
-| [2026-11-28 06:37](checks/2026-11.md#ch-lexwork-bad-ragaz-city-20261128t063750z) | lexwork-bad-ragaz-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
-| [2026-11-27 06:49](checks/2026-11.md#ch-lexwork-bad-ragaz-city-20261127t064920z) | lexwork-bad-ragaz-city | 18 | 0 | 0 | 0 | 0 (0) | keine Änderung | — |
 
 ## Selbst prüfen
 
