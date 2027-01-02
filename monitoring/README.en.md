@@ -6,7 +6,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Bad Ragaz only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-29 15:07 UTC, Bad Ragaz: systematic collection (badragaz.tlex.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2027-01-02 15:07 UTC, Bad Ragaz: systematic collection (badragaz.tlex.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -18,6 +18,24 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2027-01-02 15:07](checks/2027-01.md#ch-lexwork-bad-ragaz-city-20270102t150725z) | lexwork-bad-ragaz-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 14:07](checks/2027-01.md#ch-lexwork-bad-ragaz-city-20270102t140745z) | lexwork-bad-ragaz-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 13:07](checks/2027-01.md#ch-lexwork-bad-ragaz-city-20270102t130707z) | lexwork-bad-ragaz-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 12:09](checks/2027-01.md#ch-lexwork-bad-ragaz-city-20270102t120903z) | lexwork-bad-ragaz-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 11:06](checks/2027-01.md#ch-lexwork-bad-ragaz-city-20270102t110639z) | lexwork-bad-ragaz-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 10:06](checks/2027-01.md#ch-lexwork-bad-ragaz-city-20270102t100644z) | lexwork-bad-ragaz-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 08:08](checks/2027-01.md#ch-lexwork-bad-ragaz-city-20270102t080802z) | lexwork-bad-ragaz-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 05:00](checks/2027-01.md#ch-lexwork-bad-ragaz-city-20270102t050043z) | lexwork-bad-ragaz-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 14:08](checks/2027-01.md#ch-lexwork-bad-ragaz-city-20270101t140836z) | lexwork-bad-ragaz-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 13:07](checks/2027-01.md#ch-lexwork-bad-ragaz-city-20270101t130746z) | lexwork-bad-ragaz-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 12:07](checks/2027-01.md#ch-lexwork-bad-ragaz-city-20270101t120729z) | lexwork-bad-ragaz-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 11:07](checks/2027-01.md#ch-lexwork-bad-ragaz-city-20270101t110724z) | lexwork-bad-ragaz-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 10:07](checks/2027-01.md#ch-lexwork-bad-ragaz-city-20270101t100727z) | lexwork-bad-ragaz-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 09:07](checks/2027-01.md#ch-lexwork-bad-ragaz-city-20270101t090734z) | lexwork-bad-ragaz-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 08:07](checks/2027-01.md#ch-lexwork-bad-ragaz-city-20270101t080729z) | lexwork-bad-ragaz-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 05:19](checks/2027-01.md#ch-lexwork-bad-ragaz-city-20270101t051949z) | lexwork-bad-ragaz-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-31 11:09](checks/2026-12.md#ch-lexwork-bad-ragaz-city-20261231t110956z) | lexwork-bad-ragaz-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-31 05:17](checks/2026-12.md#ch-lexwork-bad-ragaz-city-20261231t051722z) | lexwork-bad-ragaz-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-29 15:07](checks/2026-12.md#ch-lexwork-bad-ragaz-city-20261229t150711z) | lexwork-bad-ragaz-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-29 14:07](checks/2026-12.md#ch-lexwork-bad-ragaz-city-20261229t140719z) | lexwork-bad-ragaz-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-29 13:07](checks/2026-12.md#ch-lexwork-bad-ragaz-city-20261229t130717z) | lexwork-bad-ragaz-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
@@ -126,10 +144,6 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 | [2026-12-06 06:17](checks/2026-12.md#ch-lexwork-bad-ragaz-city-20261206t061744z) | lexwork-bad-ragaz-city | 18 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-05 06:07](checks/2026-12.md#ch-lexwork-bad-ragaz-city-20261205t060749z) | lexwork-bad-ragaz-city | 18 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-04 06:13](checks/2026-12.md#ch-lexwork-bad-ragaz-city-20261204t061347z) | lexwork-bad-ragaz-city | 18 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-12-03 06:09](checks/2026-12.md#ch-lexwork-bad-ragaz-city-20261203t060947z) | lexwork-bad-ragaz-city | 18 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-12-02 06:20](checks/2026-12.md#ch-lexwork-bad-ragaz-city-20261202t062003z) | lexwork-bad-ragaz-city | 18 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-12-01 06:45](checks/2026-12.md#ch-lexwork-bad-ragaz-city-20261201t064548z) | lexwork-bad-ragaz-city | 18 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-30 06:41](checks/2026-11.md#ch-lexwork-bad-ragaz-city-20261130t064145z) | lexwork-bad-ragaz-city | 18 | 0 | 0 | 0 | 0 (0) | no change | — |
 
 ## Check it yourself
 
